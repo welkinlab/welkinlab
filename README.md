@@ -11,6 +11,7 @@
 <br />
 
 [![Website](https://img.shields.io/badge/Studio_Website-welkinlab.github.io-2F80FF?style=for-the-badge&logo=safari&logoColor=white)](https://welkinlab.github.io)
+[![X](https://img.shields.io/badge/X-@yucheng__ai-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yucheng_ai)
 [![ProjTidy](https://img.shields.io/badge/ProjTidy-Landing_Page-111827?style=for-the-badge&logo=apple&logoColor=white)](https://welkinlab.github.io/projtidy/)
 [![Download](https://img.shields.io/badge/Download_v0.1.0-5.9_MB_DMG-1E9E6A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/welkinlab/projtidy/releases/latest)
 
@@ -76,5 +77,5 @@
 <br />
 
 <div align="center">
-  <sub>Crafted by <a href="https://welkinlab.github.io">WelkinLab</a> · Open for feedback on <a href="https://github.com/welkinlab/projtidy/discussions">GitHub Discussions</a></sub>
+  <sub>Crafted by <a href="https://welkinlab.github.io">WelkinLab</a> · Follow on <a href="https://x.com/yucheng_ai">X (@yucheng_ai)</a> · Open for feedback on <a href="https://github.com/welkinlab/projtidy/discussions">GitHub Discussions</a></sub>
 </div>
