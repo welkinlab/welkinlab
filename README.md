@@ -12,8 +12,9 @@
 
 [![Website](https://img.shields.io/badge/Website-welkinlab.github.io-111827?style=for-the-badge&logo=safari&logoColor=white)](https://welkinlab.github.io)
 [![X](https://img.shields.io/badge/X-@yucheng__ai-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yucheng_ai)
+[![Bilibili](https://img.shields.io/badge/Bilibili-%E4%BA%88%E6%88%90AI-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/226628462)
 [![ProjTidy](https://img.shields.io/badge/ProjTidy-v0.1.0-1E9E6A?style=for-the-badge&logo=apple&logoColor=white)](https://welkinlab.github.io/projtidy/)
-[![Feishu Courseware](https://img.shields.io/badge/Feishu_Courseware-v0.1.0-2F80FF?style=for-the-badge&logo=next.js&logoColor=white)](https://github.com/welkinlab/feishu-courseware)
+[![Feishu Courseware](https://img.shields.io/badge/Feishu_Courseware-v0.1.0-2F80FF?style=for-the-badge&logo=next.js&logoColor=white)](https://welkinlab.github.io/feishu-courseware/)
 
 </div>
 
@@ -63,13 +64,13 @@
 
 <br />
 
-#### 02 · [Feishu Courseware](https://github.com/welkinlab/feishu-courseware) — [Release v0.1.0 ↗](https://github.com/welkinlab/feishu-courseware/releases/latest) · [Quick Start ↗](https://github.com/welkinlab/feishu-courseware#readme)
+#### 02 · [Feishu Courseware](https://github.com/welkinlab/feishu-courseware) — [Product Site ↗](https://welkinlab.github.io/feishu-courseware/) · [Release v0.1.0 ↗](https://github.com/welkinlab/feishu-courseware/releases/latest) · [Quick Start ↗](https://github.com/welkinlab/feishu-courseware#readme)
 
 > **Turn Feishu Wiki into a self-hosted, branded member courseware site — zero Markdown export, zero image re-hosting.**  
 > 把飞书知识库直接变成自有品牌会员课件站：在飞书里照常写文档、保存即上线；自带 Lumno 极简阅读端与统一管理后台、前 3 篇试看、手机号白名单 OTP、限设备并发、阅读水印、会员有效期 / RBAC 与操作审计日志。
 
 <div align="center">
-  <a href="https://github.com/welkinlab/feishu-courseware">
+  <a href="https://welkinlab.github.io/feishu-courseware/">
     <img alt="Feishu Courseware Lumno Editorial Reader" src="https://raw.githubusercontent.com/welkinlab/feishu-courseware/main/docs/screenshots/reader-lumno.png" width="96%" />
   </a>
 </div>
@@ -93,8 +94,8 @@
       <sub>Free preview for the first 3 lessons, SMS whitelist OTP (zero SMS cost for non-members), 3-device concurrency cap, and subtle phone watermarks.</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>Single-File SQLite &amp; 246 Tests</strong><br />
-      <sub>Next.js 16 + Prisma + SQLite with atomic rate limiting, CSP headers, 30-second zero-config demo mode, and 46 Vitest suites (246 tests).</sub>
+      <strong>Single-File SQLite &amp; 291 Tests</strong><br />
+      <sub>Next.js 16 + Prisma + SQLite with WAL mode, atomic rate limiting, CSP headers, 30-second zero-config demo mode, and 49 Vitest suites (291 tests).</sub>
     </td>
   </tr>
 </table>
@@ -118,5 +119,5 @@
 <br />
 
 <div align="center">
-  <sub>Crafted by <a href="https://welkinlab.github.io">WelkinLab (予成 / Yucheng)</a> · Follow on <a href="https://x.com/yucheng_ai">X (@yucheng_ai)</a> · Explore <a href="https://welkinlab.github.io">welkinlab.github.io</a></sub>
+  <sub>Crafted by <a href="https://welkinlab.github.io">WelkinLab (予成 / Yucheng)</a> · Follow on <a href="https://x.com/yucheng_ai">X (@yucheng_ai)</a> · Watch on <a href="https://space.bilibili.com/226628462">Bilibili (予成AI)</a> · Explore <a href="https://welkinlab.github.io">welkinlab.github.io</a></sub>
 </div>
