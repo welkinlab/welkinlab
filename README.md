@@ -119,5 +119,5 @@
 <br />
 
 <div align="center">
-  <sub>Crafted by <a href="https://welkinlab.github.io">WelkinLab (予成 / Yucheng)</a> · Follow on <a href="https://x.com/yucheng_ai">X (@yucheng_ai)</a> · Watch on <a href="https://space.bilibili.com/226628462">Bilibili (予成AI)</a> · Explore <a href="https://welkinlab.github.io">welkinlab.github.io</a></sub>
+  <sub>Crafted by <a href="https://welkinlab.github.io">WelkinLab (予成 / Yucheng)</a> · Follow on <a href="https://x.com/yucheng_ai">X (@yucheng_ai)</a> · Watch on <a href="https://space.bilibili.com/226628462">Bilibili (予成AI)</a> · <a href="https://web.okjike.com/u/D1A7FFCD-29D2-4035-9B71-8F17CF4B3613">Jike (予成AI)</a> · Explore <a href="https://welkinlab.github.io">welkinlab.github.io</a></sub>
 </div>
